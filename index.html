@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ClueGuard — Privacy Policy</title>
+<meta name="description" content="How the ClueGuard password manager handles your data.">
+<meta name="theme-color" content="#98111E">
+<link rel="icon" type="image/png" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+
+<header class="nav">
+  <div class="nav-inner">
+    <span class="brand"><img src="logo.png" alt="" width="32" height="32">ClueGuard</span>
+    <div class="controls">
+      <button id="langSwitch" type="button" data-i18n="other">العربية</button>
+      <button id="themeToggle" type="button" data-i18n="theme">Light / dark</button>
+    </div>
+  </div>
+</header>
+
+<div class="hero">
+  <img src="logo.png" alt="ClueGuard" width="104" height="104">
+  <h1>ClueGuard</h1>
+  <p class="kicker" data-i18n="kicker">Privacy Policy</p>
+  <p class="sub" data-i18n="sub">ClueGuard is an offline password manager. No accounts, no ads, no analytics, and your vault is never sent to us.</p>
+  <span class="pill" data-i18n="updated">Last updated: December 25, 2026</span>
+  <nav class="chips">
+    <a href="#data" data-i18n="data.t">What stays on your device</a>
+    <a href="#security" data-i18n="security.t">How your vault is protected</a>
+    <a href="#perms" data-i18n="perms.t">Permissions</a>
+    <a href="#backup" data-i18n="backup.t">Backup files</a>
+    <a href="#delete" data-i18n="delete.t">Keeping and deleting data</a>
+    <a href="#contact" data-i18n="contact.t">Contact</a>
+  </nav>
+</div>
+
+<main id="main">
+<section id="intro" class="card">
+  <h2 data-i18n="intro.t">Who we are</h2>
+  <p data-i18n="intro.p0">ClueGuard (application ID com.codenytra.amme.clueguard) is developed by ahmedmmesmail (CodeNytra). This policy covers the Android and iOS versions.</p>
+  <p data-i18n="intro.p1">In short: we do not collect, receive, sell or share your personal data. We run no server for the app.</p>
+</section>
+
+<section id="data" class="card">
+  <h2 data-i18n="data.t">What stays on your device</h2>
+  <p data-i18n="data.p0">The app stores the following locally, only so that it can work:</p>
+  <ul>
+    <li data-i18n="data.i0">The entries you add: platform name, username and password.</li>
+    <li data-i18n="data.i1">Your settings: theme, colors and language.</li>
+    <li data-i18n="data.i2">App lock data: a salted hash of your PIN (never the PIN itself), the biometric switch and the failed-attempt counter.</li>
+  </ul>
+</section>
+
+<section id="security" class="card">
+  <h2 data-i18n="security.t">How your vault is protected</h2>
+  <p data-i18n="security.p0">Passwords are encrypted with a key kept by the operating system: Android Keystore (AES-256-GCM) on Android, and a Keychain key (Secure Enclave when the device has one) on iOS.</p>
+  <p data-i18n="security.p1">Platform names and usernames are stored in the app&#x27;s private storage but are not encrypted. No security measure is perfect, and someone with full control of an unlocked or compromised device may be able to reach your data.</p>
+  <p data-i18n="security.p2">The app excludes its vault from automatic system backups: Android auto backup is turned off, and the iOS database folder is excluded from iCloud and computer backups.</p>
+</section>
+
+<section id="internet" class="card">
+  <h2 data-i18n="internet.t">Internet and third parties</h2>
+  <p data-i18n="internet.p0">ClueGuard does not request the internet permission on Android, contains no ads or analytics SDKs, and sends nothing on its own.</p>
+  <p data-i18n="internet.p1">Links you tap (developer website, GitHub, LinkedIn, app store pages, this policy) open in another app, which follows its own privacy policy.</p>
+</section>
+
+<section id="perms" class="card">
+  <h2 data-i18n="perms.t">Permissions</h2>
+  <p data-i18n="perms.p0">The app asks only for what biometric unlock needs:</p>
+  <ul>
+    <li data-i18n="perms.i0">Android: USE_BIOMETRIC (and USE_FINGERPRINT on old versions).</li>
+    <li data-i18n="perms.i1">iOS: Face ID, only if you turn on biometric unlock.</li>
+    <li data-i18n="perms.i2">Your fingerprint or face data is handled by the operating system. The app only learns whether the check succeeded.</li>
+  </ul>
+</section>
+
+<section id="clipboard" class="card">
+  <h2 data-i18n="clipboard.t">Clipboard</h2>
+  <p data-i18n="clipboard.p0">When you copy a password it goes to the system clipboard. The app marks it as sensitive on Android, keeps it off Universal Clipboard on iOS, and tries to clear it after 60 seconds. The system may prevent clearing in some cases, and other apps or keyboards may be able to read the clipboard while the value is there.</p>
+</section>
+
+<section id="backup" class="card">
+  <h2 data-i18n="backup.t">Backup files</h2>
+  <p data-i18n="backup.p0">You can export an encrypted backup protected by a password you choose. You decide where the file is saved; if you pick a cloud folder, that provider&#x27;s policy applies.</p>
+  <p data-i18n="backup.p1">We never receive the file or its password and cannot recover a forgotten password. Use a long, unique one.</p>
+</section>
+
+<section id="feedback" class="card">
+  <h2 data-i18n="feedback.t">Feedback</h2>
+  <p data-i18n="feedback.p0">If you send feedback or contact us, your own email app sends the message. We receive your email address and what you write, and use them only to reply and improve the app. Never send us passwords.</p>
+  <p data-i18n="feedback.p1">You can ask us to delete our copy of your messages at any time.</p>
+</section>
+
+<section id="delete" class="card">
+  <h2 data-i18n="delete.t">Keeping and deleting data</h2>
+  <p data-i18n="delete.p0">Data stays until you delete an entry, reset the vault in Settings, or uninstall the app. On iOS the encryption key may remain in the Keychain after uninstalling, although the database is removed. Backup files you exported stay where you saved them until you delete them.</p>
+</section>
+
+<section id="children" class="card">
+  <h2 data-i18n="children.t">Children</h2>
+  <p data-i18n="children.p0">The app is a general-purpose tool that is not directed at children, and it collects no personal data from anyone.</p>
+</section>
+
+<section id="changes" class="card">
+  <h2 data-i18n="changes.t">Changes to this policy</h2>
+  <p data-i18n="changes.p0">If the app&#x27;s behavior changes, we will update this page and the date above.</p>
+  <p data-i18n="changes.p1">This web page is hosted separately from the app; its host and Google Fonts may receive technical data such as your IP address when you visit it.</p>
+</section>
+
+<section id="contact" class="card">
+  <h2 data-i18n="contact.t">Contact</h2>
+  <p data-i18n="contact.p0">Questions about privacy:</p>
+  <p><a class="button" href="mailto:ahmedmme.26@gmail.com" dir="ltr">ahmedmme.26@gmail.com</a></p>
+</section>
+
+</main>
+
+<footer>© 2026 CodeNytra · ahmedmmesmail</footer>
+<script src="script.js"></script>
+</body>
+</html>
