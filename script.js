@@ -1,5 +1,6 @@
 (function () {
   "use strict";
+
   const translations = {
   "en": {
     "title": "ClueGuard — Privacy Policy",
@@ -7,8 +8,6 @@
     "sub": "ClueGuard is an offline password manager. No accounts, no ads, no analytics, and your vault is never sent to us.",
     "updated": "Last updated: December 25, 2026",
     "skip": "Skip to content",
-    "theme": "Light / dark",
-    "other": "العربية",
     "intro.t": "Who we are",
     "intro.p0": "ClueGuard (application ID com.codenytra.amme.clueguard) is developed by ahmedmmesmail (CodeNytra). This policy covers the Android and iOS versions.",
     "intro.p1": "In short: we do not collect, receive, sell or share your personal data. We run no server for the app.",
@@ -26,8 +25,8 @@
     "internet.p1": "Links you tap (developer website, GitHub, LinkedIn, app store pages, this policy) open in another app, which follows its own privacy policy.",
     "perms.t": "Permissions",
     "perms.p0": "The app asks only for what biometric unlock needs:",
-    "perms.i0": "Android: USE_BIOMETRIC (and USE_FINGERPRINT on old versions).",
-    "perms.i1": "iOS: Face ID, only if you turn on biometric unlock.",
+    "perms.i0": "USE_BIOMETRIC (and USE_FINGERPRINT on old versions).",
+    "perms.i1": "Face ID, only if you turn on biometric unlock.",
     "perms.i2": "Your fingerprint or face data is handled by the operating system. The app only learns whether the check succeeded.",
     "clipboard.t": "Clipboard",
     "clipboard.p0": "When you copy a password it goes to the system clipboard. The app marks it as sensitive on Android, keeps it off Universal Clipboard on iOS, and tries to clear it after 60 seconds. The system may prevent clearing in some cases, and other apps or keyboards may be able to read the clipboard while the value is there.",
@@ -45,7 +44,45 @@
     "changes.p0": "If the app's behavior changes, we will update this page and the date above.",
     "changes.p1": "This web page is hosted separately from the app; its host and Google Fonts may receive technical data such as your IP address when you visit it.",
     "contact.t": "Contact",
-    "contact.p0": "Questions about privacy:"
+    "contact.p0": "Questions about privacy:",
+    "desc": "How the ClueGuard password manager handles your data.",
+    "lang": "العربية",
+    "nav.data": "Data",
+    "nav.security": "Security",
+    "nav.perms": "Permissions",
+    "nav.backup": "Backup",
+    "nav.delete": "Deletion",
+    "nav.contact": "Contact",
+    "hero.eyebrow": "Legal & Trust",
+    "hero.badge": "Offline · no cloud",
+    "hero.view": "View permissions",
+    "intro.e": "Introduction",
+    "data.e": "On your device",
+    "card.1": "No account or sign-in",
+    "card.2": "No ads or analytics",
+    "card.3": "No server for the app",
+    "card.4": "Never sold or shared",
+    "security.e": "Protection",
+    "internet.e": "Third parties",
+    "perms.e": "Transparency",
+    "perm.android": "Android",
+    "perm.ios": "iOS",
+    "perm.bio": "Biometric data",
+    "clipboard.e": "Copying",
+    "backup.e": "Your files",
+    "feedback.e": "Messages",
+    "delete.e": "Retention",
+    "children.e": "Who it is for",
+    "changes.e": "Updates",
+    "contact.e": "Get in touch",
+    "contact.dev": "Developer",
+    "contact.company": "Company",
+    "contact.email": "Email",
+    "contact.github": "GitHub",
+    "copy": "Copy",
+    "copied": "Copied",
+    "copyTitle": "Copy email",
+    "rights": "All rights reserved."
   },
   "ar": {
     "title": "ClueGuard — سياسة الخصوصية",
@@ -53,8 +90,6 @@
     "sub": "ClueGuard مدير كلمات مرور يعمل بدون إنترنت. لا حسابات ولا إعلانات ولا أدوات تحليل، ولا تُرسل خزنتك إلينا أبدًا.",
     "updated": "آخر تحديث: ٢٥ ديسمبر ٢٠٢٦",
     "skip": "انتقل إلى المحتوى",
-    "theme": "فاتح / داكن",
-    "other": "English",
     "intro.t": "من نحن",
     "intro.p0": "تطبيق ClueGuard (المعرّف com.codenytra.amme.clueguard) من تطوير ahmedmmesmail (CodeNytra). تغطي هذه السياسة نسختي Android وiOS.",
     "intro.p1": "باختصار: نحن لا نجمع بياناتك الشخصية ولا نستقبلها ولا نبيعها ولا نشاركها، ولا يوجد لدينا أي خادم للتطبيق.",
@@ -72,8 +107,8 @@
     "internet.p1": "الروابط التي تضغطها (موقع المطوّر وGitHub وLinkedIn وصفحات المتجر وهذه السياسة) تُفتح في تطبيق آخر له سياسة خصوصيته.",
     "perms.t": "الأذونات",
     "perms.p0": "لا يطلب التطبيق إلا ما يحتاجه الفتح بالبصمة أو الوجه:",
-    "perms.i0": "أندرويد: ‏USE_BIOMETRIC (و‎USE_FINGERPRINT على الإصدارات القديمة).",
-    "perms.i1": "iOS: ‏Face ID، فقط إذا فعّلت الفتح بالبصمة أو الوجه.",
+    "perms.i0": "USE_BIOMETRIC (و‎USE_FINGERPRINT على الإصدارات القديمة).",
+    "perms.i1": "Face ID، فقط إذا فعّلت الفتح بالبصمة أو الوجه.",
     "perms.i2": "بيانات بصمتك أو وجهك يتعامل معها نظام التشغيل، والتطبيق لا يعرف إلا إن كان التحقق نجح أم لا.",
     "clipboard.t": "الحافظة",
     "clipboard.p0": "عند نسخ كلمة مرور تُوضع في حافظة النظام. يعلّمها التطبيق كبيانات حساسة على أندرويد، ويمنع انتقالها عبر Universal Clipboard على iOS، ويحاول مسحها بعد ٦٠ ثانية. قد يمنع النظام المسح في بعض الحالات، وقد تستطيع تطبيقات أو لوحات مفاتيح أخرى قراءة الحافظة أثناء وجودها.",
@@ -91,36 +126,165 @@
     "changes.p0": "إذا تغيّر سلوك التطبيق سنحدّث هذه الصفحة والتاريخ أعلاه.",
     "changes.p1": "هذه الصفحة مستضافة بشكل منفصل عن التطبيق، وقد يستقبل مستضيفها وخدمة Google Fonts بيانات تقنية مثل عنوان IP عند زيارتها.",
     "contact.t": "تواصل معنا",
-    "contact.p0": "للأسئلة عن الخصوصية:"
+    "contact.p0": "للأسئلة عن الخصوصية:",
+    "desc": "كيف يتعامل مدير كلمات المرور ClueGuard مع بياناتك.",
+    "lang": "English",
+    "nav.data": "البيانات",
+    "nav.security": "الأمان",
+    "nav.perms": "الأذونات",
+    "nav.backup": "النسخ الاحتياطي",
+    "nav.delete": "الحذف",
+    "nav.contact": "تواصل",
+    "hero.eyebrow": "الخصوصية والثقة",
+    "hero.badge": "بدون إنترنت · بدون سحابة",
+    "hero.view": "عرض الأذونات",
+    "intro.e": "مقدمة",
+    "data.e": "على جهازك",
+    "card.1": "بلا حساب أو تسجيل دخول",
+    "card.2": "بلا إعلانات أو أدوات تحليل",
+    "card.3": "لا يوجد خادم للتطبيق",
+    "card.4": "لا بيع ولا مشاركة",
+    "security.e": "الحماية",
+    "internet.e": "الأطراف الخارجية",
+    "perms.e": "الشفافية",
+    "perm.android": "أندرويد",
+    "perm.ios": "iOS",
+    "perm.bio": "بيانات البصمة والوجه",
+    "clipboard.e": "النسخ",
+    "backup.e": "ملفاتك",
+    "feedback.e": "الرسائل",
+    "delete.e": "الاحتفاظ",
+    "children.e": "لمن التطبيق",
+    "changes.e": "التحديثات",
+    "contact.e": "راسلنا",
+    "contact.dev": "المطوّر",
+    "contact.company": "الشركة",
+    "contact.email": "البريد الإلكتروني",
+    "contact.github": "GitHub",
+    "copy": "نسخ",
+    "copied": "تم النسخ",
+    "copyTitle": "نسخ البريد",
+    "rights": "جميع الحقوق محفوظة."
   }
 };
-  const root = document.documentElement;
+
+  const html = document.documentElement;
   const read = (k) => { try { return localStorage.getItem(k); } catch (e) { return null; } };
   const save = (k, v) => { try { localStorage.setItem(k, v); } catch (e) {} };
+  const currentLang = () => (html.lang === "ar" ? "ar" : "en");
 
-  function setLang(lang) {
-    root.lang = lang;
-    root.dir = lang === "ar" ? "rtl" : "ltr";
-    document.querySelectorAll("[data-i18n]").forEach((el) => {
-      el.textContent = translations[lang][el.dataset.i18n];
-    });
-    document.title = translations[lang].title;
+  function applyLanguage(lang) {
+    const dict = translations[lang];
+    html.lang = lang;
+    html.dir = lang === "ar" ? "rtl" : "ltr";
+    document.querySelectorAll("[data-i18n]").forEach((el) => { el.textContent = dict[el.dataset.i18n]; });
+    document.querySelectorAll("[data-i18n-title]").forEach((el) => { el.title = dict[el.dataset.i18nTitle]; });
+    document.title = dict.title;
+    document.querySelector('meta[name="description"]').content = dict.desc;
   }
 
   // ?lang=ar or ?lang=en in the link wins, then the saved choice, then the browser.
   const asked = new URLSearchParams(location.search).get("lang") || read("cg-lang") || navigator.language || "en";
-  setLang(asked.startsWith("ar") ? "ar" : "en");
-  root.dataset.theme = read("cg-theme") ||
+  applyLanguage(asked.startsWith("ar") ? "ar" : "en");
+  html.dataset.theme = read("cg-theme") ||
     (matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark");
 
   document.getElementById("langSwitch").addEventListener("click", () => {
-    const next = root.lang === "ar" ? "en" : "ar";
-    setLang(next);
+    const next = currentLang() === "ar" ? "en" : "ar";
+    applyLanguage(next);
     save("cg-lang", next);
   });
   document.getElementById("themeToggle").addEventListener("click", () => {
-    const next = root.dataset.theme === "dark" ? "light" : "dark";
-    root.dataset.theme = next;
+    const next = html.dataset.theme === "dark" ? "light" : "dark";
+    html.dataset.theme = next;
     save("cg-theme", next);
   });
+
+  /* ===================== Scroll progress ===================== */
+  const progressBar = document.getElementById("scrollProgress");
+  function updateProgress() {
+    const scrollTop = window.scrollY;
+    const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+    const pct = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
+    progressBar.style.width = pct + "%";
+  }
+
+  /* ===================== Back to top ===================== */
+  const backToTop = document.getElementById("backToTop");
+  function updateBackToTop() {
+    if (window.scrollY > 500) backToTop.classList.add("visible");
+    else backToTop.classList.remove("visible");
+  }
+  backToTop.addEventListener("click", () => {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  });
+
+  window.addEventListener("scroll", () => {
+    updateProgress();
+    updateBackToTop();
+  }, { passive: true });
+
+  /* ===================== Reveal on scroll ===================== */
+  const revealEls = document.querySelectorAll(".reveal");
+  if ("IntersectionObserver" in window) {
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("in-view");
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0, rootMargin: "0px 0px -60px 0px" });
+
+    revealEls.forEach((el) => observer.observe(el));
+  } else {
+    revealEls.forEach((el) => el.classList.add("in-view"));
+  }
+
+  /* ===================== Active nav link (scroll-spy) ===================== */
+  const navLinks = Array.from(document.querySelectorAll(".nav-links a"));
+  const navSectionIds = navLinks
+    .map((a) => a.getAttribute("href"))
+    .filter((href) => href && href.startsWith("#"))
+    .map((href) => href.slice(1));
+  const navSections = navSectionIds
+    .map((id) => document.getElementById(id))
+    .filter(Boolean);
+
+  function setActiveNavLink(id) {
+    navLinks.forEach((a) => {
+      a.classList.toggle("active", a.getAttribute("href") === "#" + id);
+    });
+  }
+
+  if ("IntersectionObserver" in window && navSections.length) {
+    const navObserver = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) setActiveNavLink(entry.target.id);
+      });
+    }, { rootMargin: "-45% 0px -45% 0px", threshold: 0 });
+
+    navSections.forEach((section) => navObserver.observe(section));
+  }
+
+  /* ===================== Copy email ===================== */
+  const copyBtn = document.getElementById("copyEmailBtn");
+  copyBtn.addEventListener("click", async () => {
+    const email = document.getElementById("emailText").textContent.trim();
+    try {
+      await navigator.clipboard.writeText(email);
+    } catch (e) {
+      return; // the address stays visible and can be copied by hand
+    }
+    const label = copyBtn.querySelector(".copy-label");
+    copyBtn.classList.add("copied");
+    label.textContent = translations[currentLang()].copied;
+    setTimeout(() => {
+      copyBtn.classList.remove("copied");
+      label.textContent = translations[currentLang()].copy;
+    }, 2000);
+  });
+
+  updateProgress();
+  updateBackToTop();
 })();

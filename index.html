@@ -1,128 +1,256 @@
 <!DOCTYPE html>
-<html lang="en" dir="ltr">
+<html lang="en" dir="ltr" data-theme="dark">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>ClueGuard — Privacy Policy</title>
 <meta name="description" content="How the ClueGuard password manager handles your data.">
-<meta name="theme-color" content="#98111E">
+<meta name="theme-color" content="#120A0C" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#F8F5F5" media="(prefers-color-scheme: light)">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ClueGuard — Privacy Policy">
+<meta property="og:description" content="How the ClueGuard password manager handles your data.">
+<meta property="og:site_name" content="ClueGuard">
 <link rel="icon" type="image/png" href="logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<noscript><style>.reveal { opacity: 1; transform: none; }</style></noscript>
 </head>
 <body>
-<a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+
+<div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+<a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
 
 <header class="nav">
   <div class="nav-inner">
-    <span class="brand"><img src="logo.png" alt="" width="32" height="32">ClueGuard</span>
-    <div class="controls">
-      <button id="langSwitch" type="button" data-i18n="other">العربية</button>
-      <button id="themeToggle" type="button" data-i18n="theme">Light / dark</button>
+    <a href="#top" class="brand" aria-label="ClueGuard">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span class="brand-name">ClueGuard</span>
+    </a>
+    <nav class="nav-links">
+      <a href="#data" data-i18n="nav.data">Data</a>
+      <a href="#security" data-i18n="nav.security">Security</a>
+      <a href="#perms" data-i18n="nav.perms">Permissions</a>
+      <a href="#backup" data-i18n="nav.backup">Backup</a>
+      <a href="#delete" data-i18n="nav.delete">Deletion</a>
+      <a href="#contact" data-i18n="nav.contact">Contact</a>
+    </nav>
+    <div class="nav-controls">
+      <button class="lang-switch" id="langSwitch" type="button" data-i18n="lang">العربية</button>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle dark mode">
+        <svg class="icon-sun" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <circle cx="12" cy="12" r="4" /> <path d="M12 2v2" /> <path d="M12 20v2" /> <path d="m4.93 4.93 1.41 1.41" /> <path d="m17.66 17.66 1.41 1.41" /> <path d="M2 12h2" /> <path d="M20 12h2" /> <path d="m6.34 17.66-1.41 1.41" /> <path d="m19.07 4.93-1.41 1.41" /> </svg>
+        <svg class="icon-moon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" /> </svg>
+      </button>
     </div>
   </div>
 </header>
 
-<div class="hero">
-  <img src="logo.png" alt="ClueGuard" width="104" height="104">
-  <h1>ClueGuard</h1>
-  <p class="kicker" data-i18n="kicker">Privacy Policy</p>
-  <p class="sub" data-i18n="sub">ClueGuard is an offline password manager. No accounts, no ads, no analytics, and your vault is never sent to us.</p>
-  <span class="pill" data-i18n="updated">Last updated: December 25, 2026</span>
-  <nav class="chips">
-    <a href="#data" data-i18n="data.t">What stays on your device</a>
-    <a href="#security" data-i18n="security.t">How your vault is protected</a>
-    <a href="#perms" data-i18n="perms.t">Permissions</a>
-    <a href="#backup" data-i18n="backup.t">Backup files</a>
-    <a href="#delete" data-i18n="delete.t">Keeping and deleting data</a>
-    <a href="#contact" data-i18n="contact.t">Contact</a>
-  </nav>
-</div>
-
 <main id="main">
-<section id="intro" class="card">
-  <h2 data-i18n="intro.t">Who we are</h2>
-  <p data-i18n="intro.p0">ClueGuard (application ID com.codenytra.amme.clueguard) is developed by ahmedmmesmail (CodeNytra). This policy covers the Android and iOS versions.</p>
-  <p data-i18n="intro.p1">In short: we do not collect, receive, sell or share your personal data. We run no server for the app.</p>
+<section class="hero" id="top">
+  <div class="hero-content reveal">
+    <span class="hero-logo" role="img" aria-label="ClueGuard logo"></span>
+    <p class="eyebrow" data-i18n="hero.eyebrow">Legal &amp; Trust</p>
+    <h1 class="hero-title">ClueGuard</h1>
+    <p class="hero-kicker" data-i18n="kicker">Privacy Policy</p>
+    <p class="hero-sub" data-i18n="sub">ClueGuard is an offline password manager. No accounts, no ads, no analytics, and your vault is never sent to us.</p>
+    <div class="hero-meta">
+      <span class="pill"><span class="pill-dot"></span><span data-i18n="updated">Last updated: December 25, 2026</span></span>
+      <span class="pill" data-i18n="hero.badge">Offline · no cloud</span>
+      <a class="pill pill-link" href="#perms" data-i18n="hero.view">View permissions</a>
+    </div>
+  </div>
 </section>
 
-<section id="data" class="card">
-  <h2 data-i18n="data.t">What stays on your device</h2>
-  <p data-i18n="data.p0">The app stores the following locally, only so that it can work:</p>
-  <ul>
+<div class="page-container">
+
+<section class="section reveal" id="intro">
+  <div class="section-head">
+    <span class="section-eyebrow" data-i18n="intro.e">Introduction</span>
+    <h2 data-i18n="intro.t">Who we are</h2>
+  </div>
+  <div class="prose">
+    <p data-i18n="intro.p0">ClueGuard (application ID com.codenytra.amme.clueguard) is developed by ahmedmmesmail (CodeNytra). This policy covers the Android and iOS versions.</p>
+    <p data-i18n="intro.p1">In short: we do not collect, receive, sell or share your personal data. We run no server for the app.</p>
+  </div>
+</section>
+
+<section class="section reveal" id="data">
+  <div class="section-head">
+    <span class="section-eyebrow" data-i18n="data.e">On your device</span>
+    <h2 data-i18n="data.t">What stays on your device</h2>
+    <p class="section-desc" data-i18n="data.p0">The app stores the following locally, only so that it can work:</p>
+  </div>
+  <ul class="check-list">
     <li data-i18n="data.i0">The entries you add: platform name, username and password.</li>
     <li data-i18n="data.i1">Your settings: theme, colors and language.</li>
     <li data-i18n="data.i2">App lock data: a salted hash of your PIN (never the PIN itself), the biometric switch and the failed-attempt counter.</li>
   </ul>
+  <div class="mini-grid">
+    <div class="mini-card"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M2.586 17.414A2 2 0 0 0 2 18.828V21a1 1 0 0 0 1 1h3a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h1a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h.172a2 2 0 0 0 1.414-.586l.814-.814a6.5 6.5 0 1 0-4-4z" /> <circle cx="16.5" cy="7.5" r=".5" fill="currentColor" /> </svg><span data-i18n="card.1">No account or sign-in</span></div>
+    <div class="mini-card"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <circle cx="12" cy="12" r="10" /> <path d="m4.9 4.9 14.2 14.2" /> </svg><span data-i18n="card.2">No ads or analytics</span></div>
+    <div class="mini-card"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M7 2h13a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-5" /> <path d="M10 10 2.5 2.5C2 2 2 2.5 2 5v3a2 2 0 0 0 2 2h6z" /> <path d="M22 17v-1a2 2 0 0 0-2-2h-1" /> <path d="M4 14a2 2 0 0 0-2 2v4a2 2 0 0 0 2 2h16.5l1-.5.5.5-8-8H4z" /> <path d="M6 18h.01" /> <path d="m2 2 20 20" /> </svg><span data-i18n="card.3">No server for the app</span></div>
+    <div class="mini-card"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /> <path d="m9 12 2 2 4-4" /> </svg><span data-i18n="card.4">Never sold or shared</span></div>
+  </div>
 </section>
 
-<section id="security" class="card">
-  <h2 data-i18n="security.t">How your vault is protected</h2>
-  <p data-i18n="security.p0">Passwords are encrypted with a key kept by the operating system: Android Keystore (AES-256-GCM) on Android, and a Keychain key (Secure Enclave when the device has one) on iOS.</p>
-  <p data-i18n="security.p1">Platform names and usernames are stored in the app&#x27;s private storage but are not encrypted. No security measure is perfect, and someone with full control of an unlocked or compromised device may be able to reach your data.</p>
-  <p data-i18n="security.p2">The app excludes its vault from automatic system backups: Android auto backup is turned off, and the iOS database folder is excluded from iCloud and computer backups.</p>
+<section class="section reveal" id="security">
+  <div class="section-head">
+    <span class="section-eyebrow" data-i18n="security.e">Protection</span>
+    <h2 data-i18n="security.t">How your vault is protected</h2>
+  </div>
+  <div class="prose">
+    <p data-i18n="security.p0">Passwords are encrypted with a key kept by the operating system: Android Keystore (AES-256-GCM) on Android, and a Keychain key (Secure Enclave when the device has one) on iOS.</p>
+    <p data-i18n="security.p1">Platform names and usernames are stored in the app's private storage but are not encrypted. No security measure is perfect, and someone with full control of an unlocked or compromised device may be able to reach your data.</p>
+    <p data-i18n="security.p2">The app excludes its vault from automatic system backups: Android auto backup is turned off, and the iOS database folder is excluded from iCloud and computer backups.</p>
+  </div>
 </section>
 
-<section id="internet" class="card">
-  <h2 data-i18n="internet.t">Internet and third parties</h2>
-  <p data-i18n="internet.p0">ClueGuard does not request the internet permission on Android, contains no ads or analytics SDKs, and sends nothing on its own.</p>
-  <p data-i18n="internet.p1">Links you tap (developer website, GitHub, LinkedIn, app store pages, this policy) open in another app, which follows its own privacy policy.</p>
+<section class="section reveal" id="internet">
+  <div class="section-head">
+    <span class="section-eyebrow" data-i18n="internet.e">Third parties</span>
+    <h2 data-i18n="internet.t">Internet and third parties</h2>
+  </div>
+  <div class="prose">
+    <p data-i18n="internet.p0">ClueGuard does not request the internet permission on Android, contains no ads or analytics SDKs, and sends nothing on its own.</p>
+    <p data-i18n="internet.p1">Links you tap (developer website, GitHub, LinkedIn, app store pages, this policy) open in another app, which follows its own privacy policy.</p>
+  </div>
 </section>
 
-<section id="perms" class="card">
-  <h2 data-i18n="perms.t">Permissions</h2>
-  <p data-i18n="perms.p0">The app asks only for what biometric unlock needs:</p>
-  <ul>
-    <li data-i18n="perms.i0">Android: USE_BIOMETRIC (and USE_FINGERPRINT on old versions).</li>
-    <li data-i18n="perms.i1">iOS: Face ID, only if you turn on biometric unlock.</li>
-    <li data-i18n="perms.i2">Your fingerprint or face data is handled by the operating system. The app only learns whether the check succeeded.</li>
-  </ul>
+<section class="section reveal" id="perms">
+  <div class="section-head">
+    <span class="section-eyebrow" data-i18n="perms.e">Transparency</span>
+    <h2 data-i18n="perms.t">Permissions</h2>
+    <p class="section-desc" data-i18n="perms.p0">The app asks only for what biometric unlock needs:</p>
+  </div>
+  <div class="perm-grid">
+    <article class="perm-card">
+      <div class="perm-icon"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M12 10a2 2 0 0 0-2 2c0 1.02-.1 2.51-.26 4" /> <path d="M14 13.12c0 2.38 0 6.38-1 8.88" /> <path d="M17.29 21.02c.12-.6.43-2.3.5-3.02" /> <path d="M2 12a10 10 0 0 1 18-6" /> <path d="M2 16h.01" /> <path d="M21.8 16c.2-2 .131-5.354 0-6" /> <path d="M5 19.5C5.5 18 6 15 6 12a6 6 0 0 1 .34-2" /> <path d="M8.65 22c.21-.66.45-1.32.57-2" /> <path d="M9 6.8a6 6 0 0 1 9 5.2v2" /> </svg></div>
+      <h3 data-i18n="perm.android">Android</h3>
+      <p data-i18n="perms.i0">USE_BIOMETRIC (and USE_FINGERPRINT on old versions).</p>
+    </article>
+    <article class="perm-card">
+      <div class="perm-icon"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M3 7V5a2 2 0 0 1 2-2h2" /> <path d="M17 3h2a2 2 0 0 1 2 2v2" /> <path d="M21 17v2a2 2 0 0 1-2 2h-2" /> <path d="M7 21H5a2 2 0 0 1-2-2v-2" /> <path d="M8 14s1.5 2 4 2 4-2 4-2" /> <path d="M9 9h.01" /> <path d="M15 9h.01" /> </svg></div>
+      <h3 data-i18n="perm.ios">iOS</h3>
+      <p data-i18n="perms.i1">Face ID, only if you turn on biometric unlock.</p>
+    </article>
+    <article class="perm-card perm-card-wide">
+      <div class="perm-icon perm-icon-accent"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /> </svg></div>
+      <h3 data-i18n="perm.bio">Biometric data</h3>
+      <p data-i18n="perms.i2">Your fingerprint or face data is handled by the operating system. The app only learns whether the check succeeded.</p>
+    </article>
+  </div>
 </section>
 
-<section id="clipboard" class="card">
-  <h2 data-i18n="clipboard.t">Clipboard</h2>
-  <p data-i18n="clipboard.p0">When you copy a password it goes to the system clipboard. The app marks it as sensitive on Android, keeps it off Universal Clipboard on iOS, and tries to clear it after 60 seconds. The system may prevent clearing in some cases, and other apps or keyboards may be able to read the clipboard while the value is there.</p>
+<section class="section reveal" id="clipboard">
+  <div class="section-head">
+    <span class="section-eyebrow" data-i18n="clipboard.e">Copying</span>
+    <h2 data-i18n="clipboard.t">Clipboard</h2>
+  </div>
+  <div class="prose">
+    <p data-i18n="clipboard.p0">When you copy a password it goes to the system clipboard. The app marks it as sensitive on Android, keeps it off Universal Clipboard on iOS, and tries to clear it after 60 seconds. The system may prevent clearing in some cases, and other apps or keyboards may be able to read the clipboard while the value is there.</p>
+  </div>
 </section>
 
-<section id="backup" class="card">
-  <h2 data-i18n="backup.t">Backup files</h2>
-  <p data-i18n="backup.p0">You can export an encrypted backup protected by a password you choose. You decide where the file is saved; if you pick a cloud folder, that provider&#x27;s policy applies.</p>
-  <p data-i18n="backup.p1">We never receive the file or its password and cannot recover a forgotten password. Use a long, unique one.</p>
+<section class="section reveal" id="backup">
+  <div class="section-head">
+    <span class="section-eyebrow" data-i18n="backup.e">Your files</span>
+    <h2 data-i18n="backup.t">Backup files</h2>
+  </div>
+  <div class="prose">
+    <p data-i18n="backup.p0">You can export an encrypted backup protected by a password you choose. You decide where the file is saved; if you pick a cloud folder, that provider's policy applies.</p>
+    <p data-i18n="backup.p1">We never receive the file or its password and cannot recover a forgotten password. Use a long, unique one.</p>
+  </div>
 </section>
 
-<section id="feedback" class="card">
-  <h2 data-i18n="feedback.t">Feedback</h2>
-  <p data-i18n="feedback.p0">If you send feedback or contact us, your own email app sends the message. We receive your email address and what you write, and use them only to reply and improve the app. Never send us passwords.</p>
-  <p data-i18n="feedback.p1">You can ask us to delete our copy of your messages at any time.</p>
+<section class="section reveal" id="feedback">
+  <div class="section-head">
+    <span class="section-eyebrow" data-i18n="feedback.e">Messages</span>
+    <h2 data-i18n="feedback.t">Feedback</h2>
+  </div>
+  <div class="prose">
+    <p data-i18n="feedback.p0">If you send feedback or contact us, your own email app sends the message. We receive your email address and what you write, and use them only to reply and improve the app. Never send us passwords.</p>
+    <p data-i18n="feedback.p1">You can ask us to delete our copy of your messages at any time.</p>
+  </div>
 </section>
 
-<section id="delete" class="card">
-  <h2 data-i18n="delete.t">Keeping and deleting data</h2>
-  <p data-i18n="delete.p0">Data stays until you delete an entry, reset the vault in Settings, or uninstall the app. On iOS the encryption key may remain in the Keychain after uninstalling, although the database is removed. Backup files you exported stay where you saved them until you delete them.</p>
+<section class="section reveal" id="delete">
+  <div class="section-head">
+    <span class="section-eyebrow" data-i18n="delete.e">Retention</span>
+    <h2 data-i18n="delete.t">Keeping and deleting data</h2>
+  </div>
+  <div class="prose">
+    <p data-i18n="delete.p0">Data stays until you delete an entry, reset the vault in Settings, or uninstall the app. On iOS the encryption key may remain in the Keychain after uninstalling, although the database is removed. Backup files you exported stay where you saved them until you delete them.</p>
+  </div>
 </section>
 
-<section id="children" class="card">
-  <h2 data-i18n="children.t">Children</h2>
-  <p data-i18n="children.p0">The app is a general-purpose tool that is not directed at children, and it collects no personal data from anyone.</p>
+<section class="section reveal" id="children">
+  <div class="section-head">
+    <span class="section-eyebrow" data-i18n="children.e">Who it is for</span>
+    <h2 data-i18n="children.t">Children</h2>
+  </div>
+  <div class="prose">
+    <p data-i18n="children.p0">The app is a general-purpose tool that is not directed at children, and it collects no personal data from anyone.</p>
+  </div>
 </section>
 
-<section id="changes" class="card">
-  <h2 data-i18n="changes.t">Changes to this policy</h2>
-  <p data-i18n="changes.p0">If the app&#x27;s behavior changes, we will update this page and the date above.</p>
-  <p data-i18n="changes.p1">This web page is hosted separately from the app; its host and Google Fonts may receive technical data such as your IP address when you visit it.</p>
+<section class="section reveal" id="changes">
+  <div class="section-head">
+    <span class="section-eyebrow" data-i18n="changes.e">Updates</span>
+    <h2 data-i18n="changes.t">Changes to this policy</h2>
+  </div>
+  <div class="prose">
+    <p data-i18n="changes.p0">If the app's behavior changes, we will update this page and the date above.</p>
+    <p data-i18n="changes.p1">This web page is hosted separately from the app; its host and Google Fonts may receive technical data such as your IP address when you visit it.</p>
+  </div>
 </section>
 
-<section id="contact" class="card">
-  <h2 data-i18n="contact.t">Contact</h2>
-  <p data-i18n="contact.p0">Questions about privacy:</p>
-  <p><a class="button" href="mailto:ahmedmme.26@gmail.com" dir="ltr">ahmedmme.26@gmail.com</a></p>
+<section class="section reveal contact-section" id="contact">
+  <div class="contact-card">
+  <div class="section-head">
+    <span class="section-eyebrow" data-i18n="contact.e">Get in touch</span>
+    <h2 data-i18n="contact.t">Contact</h2>
+    <p class="section-desc" data-i18n="contact.p0">Questions about privacy:</p>
+  </div>
+    <div class="contact-grid">
+      <div class="contact-row">
+        <span class="contact-label" data-i18n="contact.dev">Developer</span>
+        <span class="contact-value" dir="ltr">Ahmed Esmail</span>
+      </div>
+      <div class="contact-row">
+        <span class="contact-label" data-i18n="contact.company">Company</span>
+        <span class="contact-value">CodeNytra</span>
+      </div>
+      <div class="contact-row">
+        <span class="contact-label" data-i18n="contact.email">Email</span>
+        <span class="contact-value contact-email-wrap">
+          <a id="emailText" class="contact-link" href="mailto:ahmedmme.26@gmail.com" dir="ltr">ahmedmme.26@gmail.com</a>
+          <button class="copy-btn" id="copyEmailBtn" type="button" data-i18n-title="copyTitle" title="Copy email">
+            <svg class="copy-icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <rect width="14" height="14" x="8" y="8" rx="2" ry="2" /> <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" /> </svg><svg class="check-icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M20 6 9 17l-5-5" /> </svg><span class="copy-label" data-i18n="copy">Copy</span>
+          </button>
+        </span>
+      </div>
+      <div class="contact-row">
+        <span class="contact-label" data-i18n="contact.github">GitHub</span>
+        <a class="contact-value contact-link" dir="ltr" href="https://github.com/ahmedmmesmail" target="_blank" rel="noopener noreferrer">github.com/ahmedmmesmail</a>
+      </div>
+    </div>
+  </div>
 </section>
 
+</div>
 </main>
 
-<footer>© 2026 CodeNytra · ahmedmmesmail</footer>
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-brand"><span class="footer-mark" aria-hidden="true"></span><span>ClueGuard</span></div>
+    <p class="footer-copy">© 2026 CodeNytra. <span data-i18n="rights">All rights reserved.</span></p>
+  </div>
+</footer>
+
+<button class="back-to-top" id="backToTop" type="button" aria-label="Back to top"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="m5 12 7-7 7 7" /> <path d="M12 19V5" /> </svg></button>
+
 <script src="script.js"></script>
 </body>
 </html>
